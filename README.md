@@ -1,6 +1,6 @@
 # crag.nvim
 
-Neovim integration for [**crag**](https://crag.sh) — make every AI agent obey your codebase. One `governance.md` → 23 AI tool configs.
+Neovim integration for [**crag**](https://crag.sh) — the reliability layer for AI coding agents. Drive crag's governance workflows without leaving your editor: one `governance.md` compiles to 23 AI tool configs, and (opt-in) verified memory distills into enforced rules.
 
 ## Features
 
@@ -75,4 +75,10 @@ require('lualine').setup({
 
 ## The crag ecosystem
 
-[**crag.sh**](https://crag.sh) &middot; [Docs](https://crag.sh/docs) &middot; [GitHub](https://github.com/WhitehatD/crag) &middot; [npm](https://www.npmjs.com/package/@whitehatd/crag) &middot; [Dashboard](https://app.crag.sh) &middot; [VS Code](https://marketplace.visualstudio.com/items?itemName=whitehatd.vscode-crag) &middot; [Status](https://crag.sh/status)
+crag is the reliability layer for AI coding agents. The deterministic compiler ([**crag**](https://github.com/WhitehatD/crag)) turns one `governance.md` into 23 tool configs with no LLM and no network. On top of it, an opt-in verified-memory loop ([**crag-engine**](https://github.com/WhitehatD/crag-engine)) grounds an agent's learned claims against reality and distills the verified ones into enforced governance rules. crag.nvim is the Neovim front-end to those workflows; [crag-audit-action](https://github.com/WhitehatD/crag-audit-action) runs the same audit in CI; [app.crag.sh](https://app.crag.sh) is the cloud console.
+
+[**crag.sh**](https://crag.sh) &middot; [Docs](https://crag.sh/docs) &middot; [GitHub](https://github.com/WhitehatD/crag) &middot; [crag-engine](https://github.com/WhitehatD/crag-engine) &middot; [npm](https://www.npmjs.com/package/@whitehatd/crag) &middot; [Dashboard](https://app.crag.sh) &middot; [VS Code](https://marketplace.visualstudio.com/items?itemName=whitehatd.vscode-crag) &middot; [Status](https://crag.sh/status)
+
+---
+
+Apache-2.0 &middot; [Alexandru Cioc (WhitehatD)](https://github.com/WhitehatD)
