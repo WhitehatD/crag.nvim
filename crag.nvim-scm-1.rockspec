@@ -6,7 +6,7 @@ source = {
 description = {
   summary = "Neovim integration for crag governance workflows",
   homepage = "https://github.com/WhitehatD/crag.nvim",
-  license = "MIT",
+  license = "Apache-2.0",
 }
 dependencies = {
   "lua >= 5.1",
